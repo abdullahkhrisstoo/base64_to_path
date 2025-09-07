@@ -183,8 +183,7 @@ namespace base64_to_path
         static void Main(string[] args)
         {
             // Default connection string (press Enter or type y/yes to accept it)
-            string defaultConn =
-                "Server=91.106.105.138;Database=farmer;User Id=sa;Password=SeagullP@ssw0rd;Encrypt=True;TrustServerCertificate=True;MultipleActiveResultSets=true;Connection Timeout=60";
+            string defaultConn ="";
 
             try
             {
