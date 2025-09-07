@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "base64_to_path": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
